@@ -1,0 +1,132 @@
+
+.nav-icon-link:hover {
+  color: #f54908 !important;
+}
+
+.logo-gradient {
+  background: linear-gradient(to bottom right, #f97316, #ef4444);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+ 
+
+.profile-img {
+    border: 2px solid #fdbf6f; 
+}
+
+
+.mobile-menu-item {
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+    cursor: pointer;
+}
+
+.mobile-menu-item:hover i, .mobile-menu-item:hover span {
+    color: #f97316; 
+}
+
+.navbar-toggler:focus {
+    box-shadow: none !important;
+}
+
+
+.recipe-image-col-height {
+    height: 400px; 
+}
+@media (min-width: 992px) { 
+    .recipe-image-col-height {
+        height: 750px; 
+    }
+}
+
+
+.time-overlay-bg {
+    background-color: rgba(255, 255, 255, 0.95);
+   
+    backdrop-filter: blur(4px);
+    border-radius: 1rem; 
+}
+
+
+.badge-green-custom {
+    background-color: #d1fae5; 
+    color: #047857; 
+}
+.badge-blue-custom {
+    background-color: #eff6ff; 
+    color: #1d4ed8; 
+}
+
+
+.custom-action-btn {
+    width: 48px;
+    height: 48px;
+    background-color: #ffedd5; 
+    color: #ea580c;
+    border-radius: 0.75rem; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.15s;
+}
+.custom-action-btn:hover {
+    background-color: #fed7aa; 
+    color: #ea580c;
+}
+
+
+.btn-gradient-orange {
+    
+    background-image: linear-gradient(to right, #f97316, #ef4444);
+    border: none;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06); /* shadow-lg */
+}
+.btn-gradient-orange:hover {
+    
+    background-image: linear-gradient(to right, #ea580c, #dc2626);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    transform: scale(1.05);
+}
+
+
+.ingredients-tab-bg {
+    background-image: linear-gradient(to bottom right, #fff7ed, #fffdf5); 
+    border-radius: 1rem;
+}
+
+
+.ingredients-list li {
+    list-style: none; 
+    display: flex;
+    align-items: flex-start;
+}
+
+
+.my-circle{
+  background-color: #ea580c !important;
+  color: white !important;
+}
+
+.my-true{
+ color: #f97316 !important;
+}
+
+
+.instruction-step-icon {
+    width: 48px; 
+    height: 48px; 
+    background-color: #f97316; 
+    border-radius: 0.75rem; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: white;
+    flex-shrink: 0;
+}
